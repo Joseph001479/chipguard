@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChipGuard - Painel do Cliente</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="painel.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body class="painel-page">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>Chip<span class="logo-highlight">Guard</span></span>
+            </a>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <div class="user-profile">
+            <div class="user-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="user-info">
+                <h3 class="user-name">Carlos Silva</h3>
+                <p class="user-email">carlos@email.com</p>
+                <span class="user-plan">Plano Premium</span>
+            </div>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul>
+                <li>
+                    <a href="#dashboard" class="nav-item active">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#meus-numeros" class="nav-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Meus Números</span>
+                        <span class="nav-badge">3</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#planos" class="nav-item">
+                        <i class="fas fa-crown"></i>
+                        <span>Planos & Upgrades</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#faturas" class="nav-item">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        <span>Faturas & Pagamentos</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#certificados" class="nav-item">
+                        <i class="fas fa-certificate"></i>
+                        <span>Certificados</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#configuracoes" class="nav-item">
+                        <i class="fas fa-cog"></i>
+                        <span>Configurações</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#suporte" class="nav-item">
+                        <i class="fas fa-headset"></i>
+                        <span>Suporte</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="sidebar-footer">
+                <a href="#sair" class="nav-item logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Sair</span>
+                </a>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="top-bar">
+            <div class="top-bar-left">
+                <h1 class="page-title">Dashboard</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">Início</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Painel do Cliente</span>
+                </div>
+            </div>
+            
+            <div class="top-bar-right">
+                <div class="top-bar-actions">
+                    <button class="btn-notification" id="notificationBtn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </button>
+                    
+                    <button class="btn-quick-action" id="quickActionBtn">
+                        <i class="fas fa-plus"></i>
+                        <span>Adicionar Número</span>
+                    </button>
+                    
+                    <div class="user-menu">
+                        <button class="user-menu-toggle" id="userMenuToggle">
+                            <div class="user-avatar-small">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <span>Carlos Silva</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        
+                        <div class="user-menu-dropdown" id="userMenuDropdown">
+                            <a href="#perfil"><i class="fas fa-user"></i> Meu Perfil</a>
+                            <a href="#configuracoes"><i class="fas fa-cog"></i> Configurações</a>
+                            <a href="#seguranca"><i class="fas fa-shield-alt"></i> Segurança</a>
+                            <div class="divider"></div>
+                            <a href="login.html" class="logout"><i class="fas fa-sign-out-alt"></i> Sair</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+            <!-- Estatísticas Rápidas -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-value">3</h3>
+                        <p class="stat-label">Números Protegidos</p>
+                    </div>
+                    <div class="stat-trend positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+1 este mês</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-value">247</h3>
+                        <p class="stat-label">Dias Restantes</p>
+                    </div>
+                    <div class="stat-trend">
+                        <span>Proteção ativa</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-value">100%</h3>
+                        <p class="stat-label">Proteção Ativa</p>
+                    </div>
+                    <div class="stat-trend">
+                        <span>Todos os números</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-value">R$ 299,90</h3>
+                        <p class="stat-label">Próxima Renovação</p>
+                    </div>
+                    <div class="stat-trend warning">
+                        <i class="fas fa-clock"></i>
+                        <span>Vence em 30 dias</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Números Protegidos -->
+            <div class="section-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-mobile-alt"></i> Meus Números Protegidos</h2>
+                    <button class="btn btn-outline btn-sm">
+                        <i class="fas fa-plus"></i> Adicionar Número
+                    </button>
+                </div>
+                
+                <div class="numbers-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Número</th>
+                                <th>Operadora</th>
+                                <th>Plano</th>
+                                <th>Expira em</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="number-cell">
+                                        <i class="fas fa-phone"></i>
+                                        <div>
+                                            <strong>(11) 98765-4321</strong>
+                                            <small>Principal</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="operator-badge operator-tim">TIM</span>
+                                </td>
+                                <td>
+                                    <span class="plan-badge plan-premium">Vitalício</span>
+                                </td>
+                                <td>
+                                    <div class="expiration-cell">
+                                        <strong>15/12/2028</strong>
+                                        <small>5 anos restantes</small>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="status-badge status-active">
+                                        <i class="fas fa-check-circle"></i> Ativo
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Ver detalhes">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <button class="btn-icon" title="Renovar">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </button>
+                                        <button class="btn-icon" title="Certificado">
+                                            <i class="fas fa-certificate"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td>
+                                    <div class="number-cell">
+                                        <i class="fas fa-phone"></i>
+                                        <div>
+                                            <strong>(11) 99876-5432</strong>
+                                            <small>Comercial</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="operator-badge operator-vivo">Vivo</span>
+                                </td>
+                                <td>
+                                    <span class="plan-badge plan-basic">3 Anos</span>
+                                </td>
+                                <td>
+                                    <div class="expiration-cell">
+                                        <strong>22/05/2025</strong>
+                                        <small>247 dias restantes</small>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="status-badge status-active">
+                                        <i class="fas fa-check-circle"></i> Ativo
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Ver detalhes">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <button class="btn-icon" title="Renovar">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </button>
+                                        <button class="btn-icon" title="Certificado">
+                                            <i class="fas fa-certificate"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td>
+                                    <div class="number-cell">
+                                        <i class="fas fa-phone"></i>
+                                        <div>
+                                            <strong>(11) 91234-5678</strong>
+                                            <small>Familiar</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="operator-badge operator-claro">Claro</span>
+                                </td>
+                                <td>
+                                    <span class="plan-badge plan-intermediate">5 Anos</span>
+                                </td>
+                                <td>
+                                    <div class="expiration-cell">
+                                        <strong>30/11/2027</strong>
+                                        <small>2 anos restantes</small>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="status-badge status-warning">
+                                        <i class="fas fa-exclamation-triangle"></i> Renovação em breve
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="Ver detalhes">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <button class="btn-icon" title="Renovar">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </button>
+                                        <button class="btn-icon" title="Certificado">
+                                            <i class="fas fa-certificate"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Próximas Renovações e Atividades -->
+            <div class="columns-grid">
+                <!-- Próximas Renovações -->
+                <div class="section-card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-calendar-alt"></i> Próximas Renovações</h2>
+                    </div>
+                    
+                    <div class="renewals-list">
+                        <div class="renewal-item">
+                            <div class="renewal-info">
+                                <h4>(11) 99876-5432</h4>
+                                <p>Plano 3 Anos • Vivo</p>
+                                <span class="renewal-date">
+                                    <i class="fas fa-clock"></i> Vence em 22/05/2025
+                                </span>
+                            </div>
+                            <div class="renewal-actions">
+                                <button class="btn btn-primary btn-sm">Renovar Agora</button>
+                                <button class="btn btn-outline btn-sm">Detalhes</button>
+                            </div>
+                        </div>
+                        
+                        <div class="renewal-item">
+                            <div class="renewal-info">
+                                <h4>(11) 91234-5678</h4>
+                                <p>Plano 5 Anos • Claro</p>
+                                <span class="renewal-date">
+                                    <i class="fas fa-clock"></i> Vence em 30/11/2027
+                                </span>
+                            </div>
+                            <div class="renewal-actions">
+                                <button class="btn btn-outline btn-sm">Lembrar depois</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <a href="#todas-renovacoes" class="btn-link">
+                            <i class="fas fa-list"></i> Ver todas as renovações
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Atividades Recentes -->
+                <div class="section-card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-history"></i> Atividades Recentes</h2>
+                    </div>
+                    
+                    <div class="activities-list">
+                        <div class="activity-item">
+                            <div class="activity-icon success">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Proteção ativada</h4>
+                                <p>Número (11) 98765-4321 protegido com sucesso</p>
+                                <span class="activity-time">Hoje, 14:30</span>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon info">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Pagamento confirmado</h4>
+                                <p>Fatura #20231215-001 paga via cartão de crédito</p>
+                                <span class="activity-time">Ontem, 10:15</span>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon warning">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Renovação programada</h4>
+                                <p>Renovação automática configurada para (11) 99876-5432</p>
+                                <span class="activity-time">3 dias atrás</span>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Certificado emitido</h4>
+                                <p>Certificado de propriedade gerado para (11) 98765-4321</p>
+                                <span class="activity-time">1 semana atrás</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <a href="#todas-atividades" class="btn-link">
+                            <i class="fas fa-history"></i> Ver histórico completo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certificados -->
+            <div class="section-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-certificate"></i> Meus Certificados</h2>
+                    <button class="btn btn-primary btn-sm">
+                        <i class="fas fa-download"></i> Baixar Todos
+                    </button>
+                </div>
+                
+                <div class="certificates-grid">
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <i class="fas fa-file-certificate"></i>
+                            <h3>Certificado de Propriedade</h3>
+                        </div>
+                        <div class="certificate-body">
+                            <p><strong>Número:</strong> (11) 98765-4321</p>
+                            <p><strong>Validade:</strong> 15/12/2028</p>
+                            <p><strong>Status:</strong> Ativo e válido</p>
+                        </div>
+                        <div class="certificate-footer">
+                            <button class="btn btn-outline btn-sm">
+                                <i class="fas fa-eye"></i> Visualizar
+                            </button>
+                            <button class="btn btn-outline btn-sm">
+                                <i class="fas fa-download"></i> PDF
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Certificado ANATEL</h3>
+                        </div>
+                        <div class="certificate-body">
+                            <p><strong>Número:</strong> (11) 99876-5432</p>
+                            <p><strong>Validade:</strong> 22/05/2025</p>
+                            <p><strong>Status:</strong> Em conformidade</p>
+                        </div>
+                        <div class="certificate-footer">
+                            <button class="btn btn-outline btn-sm">
+                                <i class="fas fa-eye"></i> Visualizar
+                            </button>
+                            <button class="btn btn-outline btn-sm">
+                                <i class="fas fa-download"></i> PDF
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-header">
+                            <i class="fas fa-user-shield"></i>
+                            <h3>Certificado LGPD</h3>
+                        </div>
+                        <div class="certificate-body">
+                            <p><strong>Protocolo:</strong> LGPD-2023-00123</p>
+                            <p><strong>Emissão:</strong> 01/12/2023</p>
+                            <p><strong>Status:</strong> Proteção de dados</p>
+                        </div>
+                        <div class="certificate-footer">
+                            <button class="btn btn-outline btn-sm">
+                                <i class="fas fa-eye"></i> Visualizar
+                            </button>
+                            <button class="btn btn-outline btn-sm">
+                                <i class="fas fa-download"></i> PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer do Painel -->
+        <footer class="painel-footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <p><i class="fas fa-shield-alt"></i> <strong>ChipGuard Protection System</strong></p>
+                        <p class="small">Sistema de proteção de números v1.5.2</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <p><i class="fas fa-server"></i> <strong>Status do Sistema:</strong> <span class="status-online">Online</span></p>
+                        <p class="small">Última verificação: Hoje, 15:45</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <button class="btn btn-outline btn-xs">
+                            <i class="fas fa-question-circle"></i> Ajuda
+                        </button>
+                        <button class="btn btn-outline btn-xs">
+                            <i class="fas fa-bug"></i> Reportar Problema
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Modal de Notificações -->
+    <div class="modal modal-notifications" id="notificationsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-bell"></i> Notificações</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <div class="notification-content">
+                            <h4>Renovação em 30 dias</h4>
+                            <p>Seu plano para (11) 99876-5432 vencerá em 22/05/2025</p>
+                            <span class="notification-time">2 horas atrás</span>
+                        </div>
+                    </div>
+                    
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <h4>Proteção confirmada</h4>
+                            <p>Número (11) 98765-4321 está protegido até 15/12/2028</p>
+                            <span class="notification-time">Ontem, 14:30</span>
+                        </div>
+                    </div>
+                    
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <div class="notification-content">
+                            <h4>Pagamento recebido</h4>
+                            <p>Pagamento da fatura #20231215-001 confirmado</p>
+                            <span class="notification-time">2 dias atrás</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="btn btn-primary btn-block">Marcar todas como lidas</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Adicionar Número -->
+    <div class="modal" id="addNumberModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-plus"></i> Adicionar Novo Número</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <form id="addNumberForm">
+                    <div class="form-group">
+                        <label for="newNumber">Número de Celular</label>
+                        <input type="tel" id="newNumber" placeholder="(11) 99999-9999" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="newOperator">Operadora</label>
+                        <select id="newOperator" required>
+                            <option value="" disabled selected>Selecione a operadora</option>
+                            <option value="tim">TIM</option>
+                            <option value="vivo">Vivo</option>
+                            <option value="claro">Claro</option>
+                            <option value="oi">Oi</option>
+                            <option value="outra">Outra</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="newPlan">Plano de Proteção</label>
+                        <select id="newPlan" required>
+                            <option value="" disabled selected>Selecione o plano</option>
+                            <option value="2-anos">2 Anos - R$ 149,90</option>
+                            <option value="3-anos">3 Anos - R$ 199,90</option>
+                            <option value="5-anos">5 Anos - R$ 299,90</option>
+                            <option value="vitalicio">Vitalício - R$ 499,90</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="numberAlias">Apelido (opcional)</label>
+                        <input type="text" id="numberAlias" placeholder="Ex: Celular principal, Comercial, etc.">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-shield-alt"></i> Proteger Este Número
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="painel.js"></script>
+    
+    <script>
+        // Script específico para painel.html
+        document.addEventListener('DOMContentLoaded', function() {
+            // Toggle sidebar
+            const sidebarToggle = document.getElementById('sidebarToggle');
+            const sidebar = document.querySelector('.sidebar');
+            
+            sidebarToggle.addEventListener('click', function() {
+                sidebar.classList.toggle('collapsed');
+            });
+            
+            // Menu do usuário
+            const userMenuToggle = document.getElementById('userMenuToggle');
+            const userMenuDropdown = document.getElementById('userMenuDropdown');
+            
+            userMenuToggle.addEventListener('click', function(e) {
+                e.stopPropagation();
+                userMenuDropdown.classList.toggle('show');
+            });
+            
+            // Fechar menu ao clicar fora
+            document.addEventListener('click', function() {
+                userMenuDropdown.classList.remove('show');
+            });
+            
+            // Notificações
+            const notificationBtn = document.getElementById('notificationBtn');
+            const notificationsModal = document.getElementById('notificationsModal');
+            
+            notificationBtn.addEventListener('click', function() {
+                notificationsModal.classList.add('active');
+            });
+            
+            // Modal adicionar número
+            const quickActionBtn = document.getElementById('quickActionBtn');
+            const addNumberModal = document.getElementById('addNumberModal');
+            
+            quickActionBtn.addEventListener('click', function() {
+                addNumberModal.classList.add('active');
+            });
+            
+            // Fechar modais
+            const closeButtons = document.querySelectorAll('.modal-close');
+            closeButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.closest('.modal').classList.remove('active');
+                });
+            });
+            
+            // Fechar modais ao clicar fora
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        this.classList.remove('active');
+                    }
+                });
+            });
+            
+            // Navegação da sidebar
+            const navItems = document.querySelectorAll('.nav-item');
+            navItems.forEach(item => {
+                item.addEventListener('click', function(e) {
+                    if (this.getAttribute('href').startsWith('#')) {
+                        e.preventDefault();
+                        
+                        // Remover active de todos
+                        navItems.forEach(nav => nav.classList.remove('active'));
+                        
+                        // Adicionar active ao clicado
+                        this.classList.add('active');
+                        
+                        // Aqui você carregaria o conteúdo da seção correspondente
+                        const section = this.getAttribute('href').substring(1);
+                        console.log(`Carregando seção: ${section}`);
+                    }
+                });
+            });
+            
+            // Formulário adicionar número
+            const addNumberForm = document.getElementById('addNumberForm');
+            addNumberForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Número adicionado com sucesso!');
+                addNumberModal.classList.remove('active');
+                addNumberForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>

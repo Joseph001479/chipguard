@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChipGuard - Seu Número, Para Sempre</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Chip<span class="logo-highlight">Guard</span></span>
+                </a>
+                
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link active">Início</a>
+                    <a href="#como-funciona" class="nav-link">Como Funciona</a>
+                    <a href="#planos" class="nav-link">Planos</a>
+                    <a href="#beneficios" class="nav-link">Benefícios</a>
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#faq" class="nav-link">FAQ</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                    <a href="login.html" class="btn btn-outline btn-login">
+                        <i class="fas fa-user"></i> Área do Cliente
+                        </a>
+                </div>
+                
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Seu Número de Celular, <span class="highlight">Protegido Para Sempre</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Nunca mais perca seu número para reciclagem das operadoras. 
+                    Garanta suas conexões importantes, contatos comerciais e históricos.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#planos" class="btn btn-primary btn-large">
+                        <i class="fas fa-shield-alt"></i> Proteger Meu Número Agora
+                    </a>
+                    <a href="#como-funciona" class="btn btn-secondary btn-large">
+                        <i class="fas fa-play-circle"></i> Ver Como Funciona
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10.000+</span>
+                        <span class="stat-label">Números Protegidos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">99,8%</span>
+                        <span class="stat-label">Taxa de Sucesso</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Suporte</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Compliant ANATEL</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="screen-content">
+                            <div class="notification">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Número Protegido!</strong>
+                                    <span>Seu número (11) 98765-4321 está seguro até 2027</span>
+                                </div>
+                            </div>
+                            <div class="status-info">
+                                <div class="status-item">
+                                    <i class="fas fa-calendar-check"></i>
+                                    <span>Próxima verificação: 15/12/2024</span>
+                                </div>
+                                <div class="status-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Plano: Proteção 5 Anos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="section how-it-works" id="como-funciona">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Como Funciona</h2>
+                <p class="section-subtitle">Em 4 passos simples, seu número está protegido contra reciclagem</p>
+            </div>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <div class="step-number">1</div>
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="step-title">Registre seu Número</h3>
+                    <p class="step-description">
+                        Informe seu número e operadora. Verificamos imediatamente a situação atual.
+                    </p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <div class="step-number">2</div>
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="step-title">Escolha seu Plano</h3>
+                    <p class="step-description">
+                        Selecione entre proteção por 2, 3, 5 anos ou vitalícia. Pagamento único seguro.
+                    </p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <div class="step-number">3</div>
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="step-title">Ativamos a Proteção</h3>
+                    <p class="step-description">
+                        Nossa tecnologia gerencia automaticamente as recargas junto à operadora.
+                    </p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <div class="step-number">4</div>
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3 class="step-title">Acompanhe e Relaxe</h3>
+                    <p class="step-description">
+                        Receba notificações regulares e tenha paz sabendo que seu número está seguro.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="cta-box">
+                <h3>Pronto para proteger seu número?</h3>
+                <p>Comece agora e garanta suas conexões importantes</p>
+                <a href="#planos" class="btn btn-primary btn-large">
+                    <i class="fas fa-rocket"></i> Começar Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos & Preços -->
+    <section class="section plans" id="planos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Planos de Proteção</h2>
+                <p class="section-subtitle">Escolha a proteção ideal para seu número. Pagamento único, sem mensalidades.</p>
+            </div>
+            
+            <div class="plans-container">
+                <!-- Plano 2 Anos -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3 class="plan-name">2 Anos</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">149</span>
+                            <span class="decimal">,90</span>
+                        </div>
+                        <p class="plan-period">Proteção por 24 meses</p>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Garantia de não reciclagem</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Notificações trimestrais</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Suporte por email</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Recargas automáticas</span>
+                        </div>
+                        <div class="feature disabled">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Certificado digital</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-footer">
+                        <p class="monthly-cost">Equivalente a <strong>R$ 6,24/mês</strong></p>
+                        <button class="btn btn-outline plan-select" data-plan="2-anos">
+                            Selecionar Plano
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Plano 3 Anos (MAIS POPULAR) -->
+                <div class="plan-card featured">
+                    <div class="plan-badge">MAIS POPULAR</div>
+                    <div class="plan-header">
+                        <h3 class="plan-name">3 Anos</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">199</span>
+                            <span class="decimal">,90</span>
+                        </div>
+                        <p class="plan-period">Proteção por 36 meses</p>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Garantia de não reciclagem</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Notificações trimestrais</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Suporte prioritário</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Recargas automáticas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Certificado digital</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-footer">
+                        <p class="monthly-cost">Equivalente a <strong>R$ 5,55/mês</strong> <span class="discount">(5% OFF)</span></p>
+                        <button class="btn btn-primary plan-select" data-plan="3-anos">
+                            Selecionar Plano
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Plano 5 Anos -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3 class="plan-name">5 Anos</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">299</span>
+                            <span class="decimal">,90</span>
+                        </div>
+                        <p class="plan-period">Proteção por 60 meses</p>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Garantia de não reciclagem</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Notificações semestrais</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Suporte VIP</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Recargas automáticas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Certificado digital</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-footer">
+                        <p class="monthly-cost">Equivalente a <strong>R$ 5,00/mês</strong> <span class="discount">(16% OFF)</span></p>
+                        <button class="btn btn-outline plan-select" data-plan="5-anos">
+                            Selecionar Plano
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Plano Vitalício -->
+                <div class="plan-card premium">
+                    <div class="plan-badge">VITALÍCIO</div>
+                    <div class="plan-header">
+                        <h3 class="plan-name">Para Sempre</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">499</span>
+                            <span class="decimal">,90</span>
+                        </div>
+                        <p class="plan-period">Proteção vitalícia</p>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Garantia vitalícia</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Notificações anuais</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Suporte dedicado 24/7</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Recargas automáticas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Certificado de propriedade</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Seguro contra perda</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Designação de herdeiro</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-footer">
+                        <p class="monthly-cost"><strong>Pagamento único</strong></p>
+                        <button class="btn btn-primary plan-select" data-plan="vitalicio">
+                            <i class="fas fa-crown"></i> Selecionar Plano
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="plans-disclaimer">
+                <p><i class="fas fa-info-circle"></i> Todos os planos incluem conformidade com a ANATEL e garantia de 30 dias. Preços podem variar para números corporativos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="section benefits" id="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Por que escolher o ChipGuard?</h2>
+                <p class="section-subtitle">Vantagens exclusivas para proteger seu patrimônio digital</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3 class="benefit-title">Proteção ANATEL</h3>
+                    <p class="benefit-description">
+                        Totalmente compliant com a regulamentação da ANATEL. Trabalhamos dentro da lei para garantir seus direitos.
+                    </p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="benefit-title">Ativação Imediata</h3>
+                    <p class="benefit-description">
+                        Sua proteção é ativada em até 2 horas após a confirmação do pagamento. Sem burocracia.
+                    </p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3 class="benefit-title">Renovação Automática</h3>
+                    <p class="benefit-description">
+                        Sistema inteligente que gerencia automaticamente as recargas necessárias junto à operadora.
+                    </p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3 class="benefit-title">Certificado Digital</h3>
+                    <p class="benefit-description">
+                        Receba um certificado digital que comprova sua propriedade sobre o número protegido.
+                    </p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="benefit-title">Suporte Especializado</h3>
+                    <p class="benefit-description">
+                        Equipe especializada em telecomunicações pronta para resolver qualquer questão com as operadoras.
+                    </p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="benefit-title">Segurança Máxima</h3>
+                    <p class="benefit-description">
+                        Dados protegidos com criptografia de ponta a ponta. Conformidade completa com a LGPD.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Operadoras Suportadas -->
+    <section class="section operators">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trabalhamos com Todas as Operadoras</h2>
+                <p class="section-subtitle">Proteção garantida independente da sua operadora atual</p>
+            </div>
+            
+            <div class="operators-grid">
+                <div class="operator-logo">
+                    <i class="fas fa-signal"></i>
+                    <span>TIM</span>
+                </div>
+                <div class="operator-logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>Vivo</span>
+                </div>
+                <div class="operator-logo">
+                    <i class="fas fa-wifi"></i>
+                    <span>Claro</span>
+                </div>
+                <div class="operator-logo">
+                    <i class="fas fa-satellite-dish"></i>
+                    <span>Oi</span>
+                </div>
+                <div class="operator-logo">
+                    <i class="fas fa-broadcast-tower"></i>
+                    <span>Algar</span>
+                </div>
+                <div class="operator-logo">
+                    <i class="fas fa-tower-cell"></i>
+                    <span>Sercomtel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <p class="section-subtitle">Tire suas dúvidas sobre o serviço ChipGuard</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Isso é legal? A ANATEL permite?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, é 100% legal. Trabalhamos dentro da regulamentação da ANATEL, especificamente a Resolução nº 477/2007. Nosso serviço garante que os requisitos mínimos de utilização sejam atendidos, prevenindo a reciclagem do número.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Como vocês mantêm meu número ativo?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Utilizamos um sistema automatizado que realiza as recargas mínimas necessárias na frequência exigida pela operadora, garantindo que o número nunca atinja o período de inatividade que levaria à reciclagem.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Posso fazer portabilidade com o número protegido?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! A proteção é independente da operadora. Se você fizer portabilidade, nosso sistema se adapta automaticamente à nova operadora sem custo adicional.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>E se eu quiser cancelar antes do período?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oferecemos reembolso proporcional para os meses não utilizados (exceto plano vitalício). Basta entrar em contato com nosso suporte.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Posso proteger mais de um número?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Oferecemos descontos progressivos para múltiplos números. Na área do cliente, você pode gerenciar todos os seus números em um único painel.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Como recebo as notificações?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Você escolhe o canal preferido: email, SMS, WhatsApp ou notificações no app. Também pode acessar o status a qualquer momento na sua área do cliente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Contato -->
+    <section class="section contact" id="contato">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title">Fale Conosco</h2>
+                    <p class="contact-description">
+                        Tem alguma dúvida específica? Entre em contato conosco. Nossa equipe está pronta para ajudar.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p>(11) 99999-9999</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>suporte@chipguard.com.br</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horário de Atendimento</h4>
+                                <p>Segunda a Sexta: 8h às 20h<br>Sábado: 9h às 14h</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Seu nome completo" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Seu melhor email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Número para contato" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="subject" required>
+                                <option value="" disabled selected>Assunto</option>
+                                <option value="suporte">Suporte Técnico</option>
+                                <option value="vendas">Dúvidas sobre Vendas</option>
+                                <option value="empresas">Planos Corporativos</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Chip<span class="logo-highlight">Guard</span></span>
+                    </a>
+                    <p class="footer-description">
+                        Protegendo seu patrimônio digital desde 2023. Garantimos que seu número de celular nunca seja reciclado pelas operadoras.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#como-funciona">Como Funciona</a></li>
+                        <li><a href="#planos">Planos</a></li>
+                        <li><a href="#beneficios">Benefícios</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Contrato de Serviço</a></li>
+                        <li><a href="#">LGPD</a></li>
+                        <li><a href="#">Conformidade ANATEL</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p>Receba dicas e atualizações sobre proteção digital.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit" class="btn btn-outline">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2023 ChipGuard. Todos os direitos reservados. CNPJ: 00.000.000/0000-00
+                </p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-barcode"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Seleção de Plano -->
+    <div class="modal" id="planModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalPlanName">Selecionar Plano</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="plan-summary">
+                    <div class="summary-header">
+                        <h4 id="summaryPlanName">Plano 2 Anos</h4>
+                        <div class="summary-price">
+                            <span id="summaryPrice">R$ 149,90</span>
+                            <span id="summaryPeriod">por 24 meses</span>
+                        </div>
+                    </div>
+                    
+                    <form id="checkoutForm">
+                        <div class="form-group">
+                            <label for="customerName">Nome Completo</label>
+                            <input type="text" id="customerName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="customerEmail">Email</label>
+                            <input type="email" id="customerEmail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="customerPhone">Número a ser protegido</label>
+                            <input type="tel" id="customerPhone" placeholder="(11) 99999-9999" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="customerOperator">Operadora atual</label>
+                            <select id="customerOperator" required>
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="tim">TIM</option>
+                                <option value="vivo">Vivo</option>
+                                <option value="claro">Claro</option>
+                                <option value="oi">Oi</option>
+                                <option value="outra">Outra</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="paymentMethod">Forma de Pagamento</label>
+                            <select id="paymentMethod" required>
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="credit">Cartão de Crédito</option>
+                                <option value="pix">PIX</option>
+                                <option value="boleto">Boleto Bancário</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group terms">
+                            <input type="checkbox" id="acceptTerms" required>
+                            <label for="acceptTerms">
+                                Concordo com os <a href="#">Termos de Serviço</a> e <a href="#">Política de Privacidade</a>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-lock"></i> Finalizar Compra
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
